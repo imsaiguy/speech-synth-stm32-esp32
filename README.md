@@ -21,3 +21,6 @@ Laboratory rules (NRL Report 7948). The synthesizer follows the design Dennis
 Klatt published in 1980. No eSpeak code is used.
 
 Written with Claude Code.
+
+## License
+MIT, see [LICENSE](LICENSE).
